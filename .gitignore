@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.npm-cache/
+*.tsbuildinfo
+test-results/
+tmp/
+.vercel/
+.env*
+!.env.example
+*.log
+*.pem
+*.key
+.security/
+playwright-report/

@@ -1,0 +1,71 @@
+import data from "./data/nationalities.json";
+
+// Local English nationality adjectives from i18n-nationality (MIT).
+// Source: https://github.com/sourcecode911/i18n-nationality
+// License: licenses/i18n-nationality.txt. Normalize territory-name fallbacks.
+const corrections: Record<string, string> = {
+  AG: "Antiguan and Barbudan",
+  AR: "Argentinian",
+  BM: "Bermudian",
+  BA: "Bosnian and Herzegovinian",
+  KY: "Caymanian",
+  CX: "Christmas Islander",
+  CC: "Cocos Islander",
+  CK: "Cook Islander",
+  DJ: "Djiboutian",
+  FK: "Falkland Islander",
+  FO: "Faroese",
+  GI: "Gibraltarian",
+  GL: "Greenlandic",
+  GP: "French",
+  GU: "Guamanian",
+  VA: "Vatican",
+  HK: "Hong Konger",
+  MO: "Macanese",
+  MV: "Maldivian",
+  MQ: "French",
+  YT: "French",
+  MC: "Monegasque",
+  MS: "Montserratian",
+  NC: "New Caledonian",
+  NU: "Niuean",
+  NF: "Norfolk Islander",
+  MP: "Northern Mariana Islander",
+  PS: "Palestinian",
+  PG: "Papua New Guinean",
+  PN: "Pitcairn Islander",
+  PR: "Puerto Rican",
+  RE: "French",
+  SH: "Saint Helenian",
+  PM: "French",
+  VC: "Vincentian",
+  SJ: "Norwegian",
+  TK: "Tokelauan",
+  TM: "Turkmen",
+  TC: "Turks and Caicos Islander",
+  AE: "Emirati",
+  VU: "Ni-Vanuatu",
+  VG: "British Virgin Islander",
+  VI: "US Virgin Islander",
+  WF: "Wallisian and Futunan",
+  EH: "Sahrawi",
+  YE: "Yemeni",
+  AX: "Alandic",
+  BQ: "Dutch",
+  CW: "Curacaoan",
+  GG: "Channel Islander",
+  JE: "Channel Islander",
+  BL: "French",
+  MF: "French",
+  SX: "Sint Maartener",
+  SS: "South Sudanese",
+  XK: "Kosovan",
+};
+const uninhabited = new Set(["BV", "HM", "GS", "UM", "TF", "IO"]);
+export const nationalities = [
+  ...new Set(
+    Object.entries(data.nationalities)
+      .filter(([code]) => !uninhabited.has(code))
+      .map(([code, label]) => corrections[code] ?? label),
+  ),
+].sort();

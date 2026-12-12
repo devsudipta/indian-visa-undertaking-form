@@ -1,0 +1,69 @@
+{
+  "verified": true,
+  "templateSha256": "a95a73375f094aae9d1b25a3fb11fe09d893f00bfb99e8bb59b6f920d3ede134",
+  "boxes": {
+    "introName": {
+      "x": 184,
+      "y": 692,
+      "width": 222,
+      "height": 14,
+      "fontSize": 11
+    },
+    "fullName": {
+      "x": 227,
+      "y": 599.1,
+      "width": 323,
+      "height": 16,
+      "fontSize": 11
+    },
+    "passport": {
+      "x": 227,
+      "y": 579.9,
+      "width": 323,
+      "height": 16,
+      "fontSize": 11
+    },
+    "nationality": {
+      "x": 227,
+      "y": 560.7,
+      "width": 323,
+      "height": 16,
+      "fontSize": 11
+    },
+    "dob": {
+      "x": 227,
+      "y": 541.5,
+      "width": 323,
+      "height": 16,
+      "fontSize": 11
+    },
+    "address": {
+      "x": 227,
+      "y": 522.3,
+      "width": 323,
+      "height": 16,
+      "fontSize": 11
+    },
+    "purpose": {
+      "x": 260,
+      "y": 475.25,
+      "width": 264,
+      "height": 14,
+      "fontSize": 11
+    },
+    "returnCountry": {
+      "x": 79,
+      "y": 386.65,
+      "width": 216,
+      "height": 14,
+      "fontSize": 11
+    },
+    "placeDate": {
+      "x": 159,
+      "y": 71.05,
+      "width": 130,
+      "height": 14,
+      "fontSize": 11
+    }
+  }
+}
