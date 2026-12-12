@@ -3,7 +3,9 @@ export default defineConfig({
   testDir: "tests/browser",
   use: {
     baseURL: "http://127.0.0.1:4173",
-    channel: process.env.CI ? undefined : "msedge",
+    // Full Chromium's modern headless mode includes the PDF viewer; the default
+    // headless-shell binary downloads PDFs instead of navigating to their URL.
+    channel: process.env.CI ? "chromium" : "msedge",
   },
   webServer: {
     command: "node scripts/serve-test.mjs",
